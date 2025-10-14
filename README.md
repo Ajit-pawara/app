@@ -1,4 +1,8 @@
 https://cowvision-1.preview.emergentagent.com/
+
+https://breed-details-view.preview.emergentagent.com/
+
+
 https://breed-vision-2.preview.emergentagent.com/
 
 
